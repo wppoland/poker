@@ -13,6 +13,9 @@ wp-content/backup-db/
 wp-content/advanced-cache.php
 wp-content/wp-cache-config.php
 wp-content/debug.log
+wp-content/*.sql
+instructions.md
+clickout.test-*.json
 
 # System files
 .DS_Store
