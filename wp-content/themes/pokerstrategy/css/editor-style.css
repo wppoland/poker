@@ -1,0 +1,314 @@
+/**
+ * Editor styles for Gutenberg
+ * 
+ * @package WPPoland
+ * @version 1.0.0
+ */
+
+/* Import theme fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&display=swap');
+
+/* CSS Variables */
+:root {
+  --dl-color-neutral-0: rgba(29, 29, 29, 1);
+  --dl-color-neutral-100: rgba(51, 51, 51, 1);
+  --dl-color-neutral-200: rgba(60, 60, 60, 1);
+  --dl-color-neutral-300: rgba(128, 128, 128, 1);
+  --dl-color-neutral-400: rgba(153, 153, 153, 1);
+  --dl-color-neutral-500: rgba(176, 176, 176, 1);
+  --dl-color-neutral-600: rgba(195, 195, 195, 1);
+  --dl-color-neutral-700: rgba(204, 204, 204, 1);
+  --dl-color-neutral-800: rgba(230, 230, 230, 1);
+  --dl-color-neutral-900: rgba(233, 233, 233, 1);
+  --dl-color-neutral-950: rgba(243, 243, 243, 1);
+  --dl-color-neutral-1000: rgba(255, 255, 255, 1);
+  --dl-color-theme-primary1: #BF4408;
+  --dl-color-theme-primary2: #E65103;
+  --dl-color-theme-neutral-dark: #191818;
+  --dl-color-theme-neutral-light: #FBFAF9;
+  --dl-layout-radius-cardradius: 8px;
+  --dl-layout-radius-imageradius: 8px;
+  --dl-layout-radius-inputradius: 24px;
+  --dl-layout-radius-buttonradius: 24px;
+  --dl-layout-space-unit: 16px;
+  --dl-layout-space-halfunit: 8px;
+  --dl-layout-space-oneandhalfunits: 24px;
+  --dl-layout-space-twounits: 32px;
+  --dl-layout-space-threeunits: 48px;
+  --dl-layout-space-fourunits: 64px;
+  --dl-layout-space-fiveunits: 80px;
+}
+
+/* Base styles */
+.editor-styles-wrapper {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--dl-color-theme-neutral-dark);
+  background: var(--dl-color-theme-neutral-light);
+}
+
+.editor-styles-wrapper h1,
+.editor-styles-wrapper h2,
+.editor-styles-wrapper h3,
+.editor-styles-wrapper h4,
+.editor-styles-wrapper h5,
+.editor-styles-wrapper h6 {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  color: var(--dl-color-neutral-100);
+}
+
+.editor-styles-wrapper h1 { font-size: 33.3px; }
+.editor-styles-wrapper h2 { font-size: 27px; }
+.editor-styles-wrapper h3 { font-size: 19.8px; }
+.editor-styles-wrapper h4 { font-size: 17.1px; }
+.editor-styles-wrapper h5 { font-size: 15.3px; }
+.editor-styles-wrapper h6 { font-size: 13.5px; }
+
+.editor-styles-wrapper p {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.editor-styles-wrapper a {
+  color: var(--dl-color-theme-primary1);
+  text-decoration: none;
+}
+
+.editor-styles-wrapper a:hover {
+  color: var(--dl-color-theme-primary2);
+}
+
+/* Block styles */
+.editor-styles-wrapper .wp-block {
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.editor-styles-wrapper .wp-block-heading {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+.editor-styles-wrapper .wp-block-paragraph {
+  margin-bottom: 1rem;
+}
+
+.editor-styles-wrapper .wp-block-image {
+  margin: 2rem 0;
+}
+
+.editor-styles-wrapper .wp-block-image img {
+  border-radius: var(--dl-layout-radius-imageradius);
+}
+
+.editor-styles-wrapper .wp-block-quote {
+  border-left: 4px solid var(--dl-color-theme-primary1);
+  padding-left: var(--dl-layout-space-unit);
+  margin: 2rem 0;
+  font-style: italic;
+  color: var(--dl-color-neutral-300);
+}
+
+.editor-styles-wrapper .wp-block-quote cite {
+  font-style: normal;
+  font-weight: 600;
+  color: var(--dl-color-neutral-100);
+}
+
+.editor-styles-wrapper .wp-block-code {
+  background: var(--dl-color-neutral-800);
+  color: var(--dl-color-neutral-100);
+  padding: var(--dl-layout-space-unit);
+  border-radius: var(--dl-layout-radius-cardradius);
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  overflow-x: auto;
+}
+
+.editor-styles-wrapper .wp-block-preformatted {
+  background: var(--dl-color-neutral-800);
+  color: var(--dl-color-neutral-100);
+  padding: var(--dl-layout-space-unit);
+  border-radius: var(--dl-layout-radius-cardradius);
+  font-family: 'Courier New', monospace;
+  font-size: 14px;
+  overflow-x: auto;
+}
+
+.editor-styles-wrapper .wp-block-list {
+  margin: 1rem 0;
+  padding-left: 2rem;
+}
+
+.editor-styles-wrapper .wp-block-list li {
+  margin-bottom: 0.5rem;
+}
+
+.editor-styles-wrapper .wp-block-table {
+  margin: 2rem 0;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.editor-styles-wrapper .wp-block-table th,
+.editor-styles-wrapper .wp-block-table td {
+  border: 1px solid var(--dl-color-neutral-800);
+  padding: 12px;
+  text-align: left;
+}
+
+.editor-styles-wrapper .wp-block-table th {
+  background: var(--dl-color-neutral-800);
+  font-weight: 600;
+  color: var(--dl-color-neutral-100);
+}
+
+.editor-styles-wrapper .wp-block-button .wp-block-button__link {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: var(--dl-color-theme-primary1);
+  color: var(--dl-color-neutral-1000);
+  text-decoration: none;
+  border-radius: var(--dl-layout-radius-buttonradius);
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.editor-styles-wrapper .wp-block-button .wp-block-button__link:hover {
+  background-color: var(--dl-color-theme-primary2);
+}
+
+.editor-styles-wrapper .wp-block-button.is-style-outline .wp-block-button__link {
+  background-color: transparent;
+  color: var(--dl-color-theme-primary1);
+  border: 2px solid var(--dl-color-theme-primary1);
+}
+
+.editor-styles-wrapper .wp-block-button.is-style-outline .wp-block-button__link:hover {
+  background-color: var(--dl-color-theme-primary1);
+  color: var(--dl-color-neutral-1000);
+}
+
+.editor-styles-wrapper .wp-block-group {
+  margin: 2rem 0;
+  padding: var(--dl-layout-space-threeunits);
+  background: var(--dl-color-neutral-1000);
+  border: 1px solid var(--dl-color-neutral-800);
+  border-radius: var(--dl-layout-radius-cardradius);
+}
+
+.editor-styles-wrapper .wp-block-cover {
+  margin: 2rem 0;
+  border-radius: var(--dl-layout-radius-cardradius);
+  overflow: hidden;
+}
+
+.editor-styles-wrapper .wp-block-cover h2,
+.editor-styles-wrapper .wp-block-cover h3,
+.editor-styles-wrapper .wp-block-cover h4,
+.editor-styles-wrapper .wp-block-cover h5,
+.editor-styles-wrapper .wp-block-cover h6 {
+  color: var(--dl-color-neutral-1000);
+}
+
+.editor-styles-wrapper .wp-block-cover p {
+  color: var(--dl-color-neutral-1000);
+}
+
+.editor-styles-wrapper .wp-block-columns {
+  margin: 2rem 0;
+}
+
+.editor-styles-wrapper .wp-block-column {
+  margin-bottom: 1rem;
+}
+
+.editor-styles-wrapper .wp-block-media-text {
+  margin: 2rem 0;
+}
+
+.editor-styles-wrapper .wp-block-media-text .wp-block-media-text__content {
+  padding: var(--dl-layout-space-threeunits);
+}
+
+.editor-styles-wrapper .wp-block-separator {
+  margin: 3rem auto;
+  border: none;
+  border-top: 2px solid var(--dl-color-neutral-800);
+  max-width: 100px;
+}
+
+.editor-styles-wrapper .wp-block-spacer {
+  margin: 0;
+}
+
+/* Utility classes */
+.editor-styles-wrapper .text-center {
+  text-align: center;
+}
+
+.editor-styles-wrapper .text-left {
+  text-align: left;
+}
+
+.editor-styles-wrapper .text-right {
+  text-align: right;
+}
+
+.editor-styles-wrapper .has-small-font-size {
+  font-size: 14px;
+}
+
+.editor-styles-wrapper .has-medium-font-size {
+  font-size: 16px;
+}
+
+.editor-styles-wrapper .has-large-font-size {
+  font-size: 20px;
+}
+
+.editor-styles-wrapper .has-larger-font-size {
+  font-size: 24px;
+}
+
+.editor-styles-wrapper .has-huge-font-size {
+  font-size: 32px;
+}
+
+/* Color classes */
+.editor-styles-wrapper .has-primary-color {
+  color: var(--dl-color-theme-primary1);
+}
+
+.editor-styles-wrapper .has-primary-background-color {
+  background-color: var(--dl-color-theme-primary1);
+}
+
+.editor-styles-wrapper .has-secondary-color {
+  color: var(--dl-color-neutral-100);
+}
+
+.editor-styles-wrapper .has-secondary-background-color {
+  background-color: var(--dl-color-neutral-100);
+}
+
+.editor-styles-wrapper .has-light-color {
+  color: var(--dl-color-neutral-300);
+}
+
+.editor-styles-wrapper .has-light-background-color {
+  background-color: var(--dl-color-neutral-300);
+}
+
+.editor-styles-wrapper .has-dark-color {
+  color: var(--dl-color-theme-neutral-dark);
+}
+
+.editor-styles-wrapper .has-dark-background-color {
+  background-color: var(--dl-color-theme-neutral-dark);
+}

@@ -1,0 +1,126 @@
+/**
+ * Login page styles
+ * 
+ * @package WPPoland
+ * @version 1.0.0
+ */
+
+body.login {
+    background: var(--dl-color-theme-neutral-light);
+    font-family: 'Open Sans', sans-serif;
+}
+
+body.login div#login h1 a {
+    background-image: url('../public/image1i191-qq5r-200h.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 300px;
+    height: 60px;
+    margin: 0 auto 25px;
+}
+
+body.login #loginform {
+    background: var(--dl-color-neutral-1000);
+    border: 1px solid var(--dl-color-neutral-800);
+    border-radius: var(--dl-layout-radius-cardradius);
+    box-shadow: 0px 4px 12px 0px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+}
+
+body.login #loginform p {
+    margin-bottom: 20px;
+}
+
+body.login #loginform label {
+    color: var(--dl-color-neutral-100);
+    font-weight: 600;
+    margin-bottom: 8px;
+    display: block;
+}
+
+body.login #loginform input[type="text"],
+body.login #loginform input[type="password"] {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid var(--dl-color-neutral-800);
+    border-radius: var(--dl-layout-radius-inputradius);
+    background-color: var(--dl-color-neutral-1000);
+    color: var(--dl-color-neutral-100);
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+body.login #loginform input[type="text"]:focus,
+body.login #loginform input[type="password"]:focus {
+    outline: none;
+    border-color: var(--dl-color-theme-primary1);
+    box-shadow: 0 0 0 3px rgba(191, 68, 8, 0.1);
+}
+
+body.login #loginform input[type="submit"] {
+    width: 100%;
+    padding: 12px 24px;
+    background-color: var(--dl-color-theme-primary1);
+    color: var(--dl-color-neutral-1000);
+    border: none;
+    border-radius: var(--dl-layout-radius-buttonradius);
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+body.login #loginform input[type="submit"]:hover {
+    background-color: var(--dl-color-theme-primary2);
+}
+
+body.login #nav a,
+body.login #backtoblog a {
+    color: var(--dl-color-theme-primary1);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+body.login #nav a:hover,
+body.login #backtoblog a:hover {
+    color: var(--dl-color-theme-primary2);
+}
+
+body.login .message {
+    background: var(--dl-color-neutral-800);
+    border-left: 4px solid var(--dl-color-theme-primary1);
+    color: var(--dl-color-neutral-100);
+    padding: 15px 20px;
+    margin: 0 0 20px;
+    border-radius: var(--dl-layout-radius-radius4);
+}
+
+body.login .message.error {
+    border-left-color: var(--dl-color-primary-red);
+}
+
+body.login #login_error {
+    background: var(--dl-color-neutral-800);
+    border-left: 4px solid var(--dl-color-primary-red);
+    color: var(--dl-color-neutral-100);
+    padding: 15px 20px;
+    margin: 0 0 20px;
+    border-radius: var(--dl-layout-radius-radius4);
+}
+
+body.login .privacy-policy-page-link {
+    color: var(--dl-color-neutral-300);
+    font-size: 14px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+body.login .privacy-policy-page-link a {
+    color: var(--dl-color-theme-primary1);
+    text-decoration: none;
+}
+
+body.login .privacy-policy-page-link a:hover {
+    color: var(--dl-color-theme-primary2);
+}
