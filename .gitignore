@@ -1,11 +1,17 @@
-# WordPress
+# WordPress Core (exclude everything except our custom content)
+wp-admin/
+wp-includes/
+wp-*.php
+xmlrpc.php
+index.php
+readme.html
+license.txt
 wp-config.php
 wp-content/uploads/
 wp-content/cache/
 wp-content/backup-db/
 wp-content/advanced-cache.php
 wp-content/wp-cache-config.php
-wp-content/cache/
 wp-content/debug.log
 
 # System files
